@@ -1,0 +1,9 @@
+# Render Blueprint – deploy as Static Site
+# https://render.com/docs/static-sites
+
+services:
+  - type: static_site
+    name: itssophier-frontend
+    buildCommand: npm install && npm run build
+    publishPath: dist
+    # For React Router: in Dashboard → Redirects add rewrite: /* → /index.html
